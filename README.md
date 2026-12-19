@@ -1,16 +1,27 @@
-## Hi there 👋
+<picture> <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg"> <img width="100%" src="assets/name-light.svg" alt="Morm Kimheng. Based in Phnom Penh. I build whatever I'm curious about: web apps, desktop tools, payments and games."> </picture> <p align="center"> I'm Kimheng, a software engineering student in Phnom Penh, Cambodia. I build whatever I'm curious about. <br><br> <a href="https://rickydev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-rickydev.vercel.app-FFE500?style=flat-square&labelColor=0D0D0D" alt="Portfolio"></a> <a href="https://t.me/rickyinnitz"><img src="https://img.shields.io/badge/Telegram-@rickyinnitz-00D166?style=flat-square&logo=telegram&logoColor=00D166&labelColor=0D0D0D" alt="Telegram"></a> <a href="mailto:m.kimheng.dev@gmail.com"><img src="https://img.shields.io/badge/Email-m.kimheng.dev-FF5C7A?style=flat-square&logo=gmail&logoColor=FF5C7A&labelColor=0D0D0D" alt="Email"></a> <a href="https://web.facebook.com/rixkyz/"><img src="https://img.shields.io/badge/Facebook-rixkyz-8A8A8A?style=flat-square&logo=facebook&logoColor=F5F0E8&labelColor=0D0D0D" alt="Facebook"></a> <br> <img src="https://komarev.com/ghpvc/?username=rickyinnitdev&label=profile%20views&color=0D0D0D&style=flat-square" alt="Profile views"> </p>
+Built
+<table> <tr> <td width="50%" valign="top"> <a href="https://rickydev.vercel.app/projects/pteasjoul/"><img src="https://kimheng.vercel.app/posters/pteasjoul.jpg" alt="PteasJoul" width="100%"></a> <br><b><a href="https://rickydev.vercel.app/projects/pteasjoul/">PteasJoul</a></b> · <sub>React · Supabase · Telegram · Bakong KHQR</sub> <br>Khmer/English rent billing, collections and tenant messaging for Cambodian landlords, with Telegram delivery and KHQR checkout. Running as a controlled pilot. <br><sub><a href="https://pteasjoul.vercel.app">pteasjoul.vercel.app</a></sub> </td> <td width="50%" valign="top"> <a href="https://rickydev.vercel.app/projects/khqr-payment-integration/"><img src="https://rickydev.vercel.app/images/projects/khqr-payment-integration.svg" alt="KHQR Payment Integration" width="100%"></a> <br><b><a href="https://rickydev.vercel.app/projects/khqr-payment-integration/">KHQR Payment Integration</a></b> · <sub>Node.js · SQLite · Bakong Open API</sub> <br>A reusable JavaScript module for live KHQR payments through Bakong, with a responsive checkout and automatic confirmation. <br><sub>Live payments tested</sub> </td> </tr> <tr> <td width="50%" valign="top"> <a href="https://rickydev.vercel.app/projects/luma-haven/"><img src="https://kimheng.vercel.app/posters/luma-haven.jpg" alt="Luma Haven" width="100%"></a> <br><b><a href="https://rickydev.vercel.app/projects/luma-haven/">Luma Haven</a></b> · <sub>Vue 3 · Django REST · PostgreSQL · Celery</sub> <br>A hotel management system that turns bookings and operations into manager decisions, with guest, staff and executive portals. <br><sub>Team project · <a href="https://github.com/Zenju17/Luma-Haven">code</a></sub> </td> <td width="50%" valign="top"> <a href="https://rickydev.vercel.app/projects/cambobid/"><img src="https://rickydev.vercel.app/images/projects/cambobid-auctions.png" alt="CamboBid" width="100%"></a> <br><b><a href="https://rickydev.vercel.app/projects/cambobid/">CamboBid</a></b> · <sub>Vue 3 · Supabase · Tailwind · Pinia</sub> <br>A Cambodian auction marketplace with live bidding, seller listings and a separate admin dashboard. <br><sub><a href="https://cambobid.vercel.app">cambobid.vercel.app</a> · <a href="https://github.com/rickyinnitdev/CamboBid">code</a></sub> </td> </tr> </table> <details> <summary><b>More things I've made</b></summary> <br>
+Annotate: click an element on a running site, describe the change, and your AI coding agent finds the file and line and edits it. Still in progress.
+R Browser: a lightweight Windows browser on WebView2, with a custom dark interface and a built-in ad blocker.
+WanderPenh: a Phnom Penh location-guessing game with solo play, AI battles, ranked leaderboards and party rooms, all on one Cloudflare Worker.
+ReanEy: an AI study advisor that helps Cambodian students pick a university major from their BAC II grades, interests, budget and location. Team project.
+Neang Neath: a story-driven Roblox horror game set in a Khmer household, with co-op roles and ritual puzzles. Demo coming.
+</details>
+Stack
+<picture> <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"> <img width="100%" src="assets/stack-light.svg" alt="Languages: TypeScript, JavaScript, Python, Lua, Dart, C#, C++, PHP, HTML/CSS. Frontend: Vue, React, Astro, Next.js, Tailwind CSS, Pinia, TanStack Query, Vite. Backend: FastAPI, Django, Laravel, Livewire, Jetstream, Spring, ASP.NET, Node.js, Celery, Redis, Prisma. Mobile and desktop: Flutter, Electron, Qt, WebView2, WinForms, CustomTkinter, Roblox Studio. Data: Supabase, PostgreSQL, MySQL, SQLite, SQL Server, Oracle, Firebase, Cloud Firestore, SQLCipher. DevOps and tools: Git, GitHub, Docker, Podman, Vercel, Render, Cloudflare Workers, Playwright, Figma, VS Code, Visual Studio. AI and APIs: Gemini, Groq, MCP, Telegram Bot API, Bakong Open API."> </picture>
+Journey
+<picture> <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg"> <img align="right" width="380" src="assets/profile-light.svg" alt="const kimheng = { based: 'Phnom Penh', studying: 'Software Engineering', building: 'PteasJoul', loves: 'Making things work' }"> </picture>
 
-<!--
-**rickyinnitdev/rickyinnitdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+2026 · Put PteasJoul into a controlled pilot, with Telegram and Bakong KHQR.
 
-Here are some ideas to get you started:
+2026 · Built a reusable KHQR integration and tested live payments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+2026 · Shipped CamboBid, ReanEy and Botum with BELTEI teammates.
+
+2024 – now · B.Sc. Software Engineering at Beltei International University.
+
+2024 · First React and full-stack projects: the BELTEI website and an ASP.NET cafe ordering platform.
+
+2023 · A C# stock management system and a PHP admin dashboard. <br clear="right">
+
+<p align="center"> <br> <b>Let's build something amazing together.</b> <br> <sub><a href="https://rickydev.vercel.app">rickydev.vercel.app</a></sub> </p>
